@@ -1,0 +1,47 @@
+# 项目初始化命令记录
+
+## 1. 创建 Vite + React + TypeScript 项目
+npm create vite@latest apps/web -- --template react-ts
+
+## 2. 进入项目目录并安装依赖
+cd apps/web && npm install
+
+## 3. 安装项目依赖
+npm install zustand @radix-ui/react-slot class-variance-authority clsx tailwind-merge lucide-react
+
+## 4. 安装 Tailwind CSS 相关包
+npm install -D tailwindcss postcss autoprefixer @tailwindcss/postcss
+
+## 5. 配置文件
+- tailwind.config.js - 自定义主题颜色
+- postcss.config.js - 使用 @tailwindcss/postcss
+- tsconfig.app.json - TypeScript 配置
+- src/vite-env.d.ts - CSS 模块声明
+
+## 6. 创建项目结构
+```
+apps/web/src/
+├── tools/                   # 工具模块目录
+│   ├── index.ts            # 工具注册机制
+│   ├── timestamp/          # 时间戳工具
+│   │   └── TimestampTool.tsx
+│   └── encoding/           # 编码解码工具
+│       └── EncodingTool.tsx
+├── components/ui/          # UI 组件
+├── hooks/                  # 自定义 hooks
+├── lib/
+│   └── utils.ts            # 工具函数 (cn)
+├── App.tsx                 # 主应用
+├── index.css               # 全局样式 (Tailwind)
+└── main.tsx                # 入口文件
+```
+
+## 7. 技术栈
+- React 18 + TypeScript
+- Vite 5 (构建工具)
+- Tailwind CSS 4.x (样式)
+- Lucide React (图标)
+
+## 8. 运行项目
+npm run dev   # 开发模式
+npm run build # 生产构建
